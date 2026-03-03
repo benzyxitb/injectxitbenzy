@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>System Control</title>
+    <style>
+        body {
+            background-color: black;
+            color: #00ff00;
+            font-family: monospace;
+            text-align: center;
+            padding-top: 100px;
+        }
+
+        button {
+            background: black;
+            border: 2px solid #00ff00;
+            color: #00ff00;
+            padding: 15px 30px;
+            margin: 20px;
+            font-size: 16px;
+            cursor: pointer;
+        }
+
+        button:hover {
+            background: #00ff00;
+            color: black;
+        }
+
+        #notif {
+            margin-top: 40px;
+            font-size: 20px;
+        }
+    </style>
+</head>
+<body>
+
+<h1>SYSTEM CONTROL</h1>
+<h1>XIT B</h1>
+<h1>IOS SENSI 100 70 40 44 0</h1>
+<h1>ANDRO SENSI 127 100 55 10 10 DPI 500-550</h1>
+
+<button onclick="activate()">Activate</button>
+<button onclick="deactivate()">Deactivate</button>
+
+<div id="notif"></div>
+
+<script>
+    function activate() {
+        document.getElementById("notif").innerText = "INJECT ACTIVE!";
+    }
+
+    function deactivate() {
+        document.getElementById("notif").innerText = "INJECT NON ACTIVE!";
+    }
+</script>
+
+</body>
+</html>
